@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "${mod_id}",
+	"version": "${version}",
+	"name": "${mod_name}",
+	"description": "${description}",
+	"authors": [
+		"${mod_author}"
+	],
+	"contact": {
+		"sources": "https://github.com/blxckdog/ClassicBattleTowers"
+	},
+	"license": "${license}",
+	"icon": "assets/battletowers/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"gr1mly4memes.battletowers.BattleTowersFabric"
+		],
+		"client": [
+			"gr1mly4memes.battletowers.BattleTowersFabricClient"
+		]
+	},
+	"mixins": [
+		"${mod_id}.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=${fabric_loader_version}",
+		"fabric-api": "*",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=${java_version}"
+	}
+}
