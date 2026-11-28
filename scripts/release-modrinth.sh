@@ -42,6 +42,7 @@ cat > version.json <<EOF
   "name": "Battle Towers ${VERSION_NUMBER}",
   "version_number": "${VERSION_NUMBER}",
   "changelog": $(printf '%s' "$CHANGELOG" | jq -Rs .),
+  "dependencies": [],
   "game_versions": ["${MC_VERSION}"],
   "version_type": "release",
   "loaders": ["fabric", "neoforge"],
