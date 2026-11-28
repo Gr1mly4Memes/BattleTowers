@@ -60,8 +60,8 @@ echo "Releasing Battle Towers ${VERSION_NUMBER} (${MC_VERSION}) to Modrinth..."
 RESPONSE=$(curl -sS -w '\n%{http_code}' -X POST "https://api.modrinth.com/v2/version" \
   -H "Authorization: ${MODRINTH_TOKEN}" \
   -F "data=<version.json;type=application/json" \
-  -F "fabric=<${FABRIC_JAR};type=application/octet-stream" \
-  -F "neoforge=<${NEOFORGE_JAR};type=application/octet-stream")
+  -F "fabric=@${FABRIC_JAR};type=application/octet-stream" \
+  -F "neoforge=@${NEOFORGE_JAR};type=application/octet-stream")
 
 HTTP_CODE=$(printf '%s' "$RESPONSE" | tail -n1)
 BODY=$(printf '%s' "$RESPONSE" | sed '$d')
