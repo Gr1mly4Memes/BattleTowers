@@ -12,9 +12,7 @@
           "location_predicate": {
             "predicate_type": "minecraft:always_true"
           },
-          "output_state": {
-            "Name": "minecraft:spawner"
-          },
+          "output_state": "minecraft:spawner",
           "block_entity_modifier": {
             "type": "minecraft:append_static",
             "data": {
@@ -52,9 +50,7 @@
           "location_predicate": {
             "predicate_type": "minecraft:always_true"
           },
-          "output_state": {
-            "Name": "minecraft:spawner"
-          },
+          "output_state": "minecraft:spawner",
           "block_entity_modifier": {
             "type": "minecraft:append_static",
             "data": {
@@ -92,9 +88,7 @@
           "location_predicate": {
             "predicate_type": "minecraft:always_true"
           },
-          "output_state": {
-            "Name": "minecraft:spawner"
-          },
+          "output_state": "minecraft:spawner",
           "block_entity_modifier": {
             "type": "minecraft:append_static",
             "data": {
@@ -131,9 +125,7 @@
           "location_predicate": {
             "predicate_type": "minecraft:always_true"
           },
-          "output_state": {
-            "Name": "minecraft:spawner"
-          },
+          "output_state": "minecraft:spawner",
           "block_entity_modifier": {
             "type": "minecraft:append_static",
             "data": {
