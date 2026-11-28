@@ -16,13 +16,9 @@ pluginManagement {
     }
 }
 
-// Foojay toolchain auto-download disabled: it requires network access to the
-// Gradle plugin portal at settings-evaluation time and breaks offline IDE sync.
-// Toolchains will resolve from your local JDK 25 install instead.
-// To re-enable automatic JDK provisioning, uncomment the block below:
-// plugins {
-//     id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
-// }
+ plugins {
+     id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+ }
 
 rootProject.name = 'BattleTowers'
 includeBuild('build-logic')

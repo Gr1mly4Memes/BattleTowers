@@ -1,3 +1,0 @@
-/locate structure battletowers:cobblestone_tower
-/tp @s -528 ~ 208
-/gamemode creative
